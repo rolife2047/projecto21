@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Beyond the Galaxy</title>
+    <link rel="stylesheet" href="Rob&Ale.css">
+    <script src="Rob&Ale.js"></script>
+
+</head>
+<body>
+    <img style="width: 100%; height: auto; display: block;" src="images/planov3.png" alt="Top Image" />
+
+    <header class="top">
+        <div class="wrap">
+            <h1>Beyond the Galaxy</h1>
+            <nav>           
+                <a href="#compare">Compare</a>
+                <a href="#sim">Sim</a>
+                <a href="#form">Form</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap">   <!-- Addera wrap class för main content -->
+                 <!--Jönföra Section-->
+        <section id="compare" class="grid">
+                <!--Class till första artikel(card)-->
+            <article class="card">
+                <img class="img" src="images/green.jpg" alt="Green Flash" />
+                <h2>Green Flash</h2>
+                <p>The "Green Sun" in Reality: The Green Flash</p>
+                <button class="btn" type="button">Show More<span class="btn-info" id="infoGreen"></span></button>
+                <p class="muted" id="moreGreen"></p><!-- Addera id för Green Flash information -->
+            </article>
+                <!--artikel (card)nummer 2-->
+            <article class="card">
+                <img class="img" src="images/yellow.jpg" alt="Yellow Sun" />
+                <h2>Yellow Sun</h2>
+                <p>The "Yellow Sun" in Reality: Our Sun</p>
+                <button class="btn" type="button">Show More<span class="btn-info" id="infoYellow"></span></button>
+                <p class="muted" id="moreYellow"></p><!-- Addera id för Yellow Sun information -->
+            </article>
+                 <!--artikel (card)nummer 3-->
+            <article class="card">
+                <img class="img" src="images/pink.jpg" alt="Pink Sun" />
+                <h2>Pink Sun</h2>
+                <p>The "Old" Pink Sun (Aged Star)</p>
+                <button class="btn" type="button">Show More<span class="btn-info" id="infoPink"></span></button>
+                <p class="muted" id="morePink"></p><!-- Addera id för Pink Sun information -->
+            </article>
+                <!--artikel (card)nummer 4-->
+            <article class="card">
+                <img class="img" src="images/blue.jpg" alt="Blue Sun" />
+                <h2>Blue Sun</h2>
+                <p>The "Young" Blue Sun (Massive Star)</p>
+                <button class="btn" type="button">Show More<span class="btn-info" id="infoBlue"></span></button>
+                <p class="muted" id="moreBlue"></p><!-- Addera id för Blue Sun information -->
+            </article>
+        </section>
+
+                    <!--Simulering Section-->
+        <section id="sim" class="card">
+            <h2>Simulation 0 = young, 100 = old</h2>
+            
+            <!--Simulering slider side to side-->
+            <div class="simRow">
+                <label for="age">Age</label>
+                <span class="pill" id="ageOut">0</span>
+            </div>
+            <!--Från 0 till 1000 slider-->
+            <input id="age" type="range" min="0" max="1000" value="0" />
+            <p class="muted" id="simText">Young Sun: blue-white size.</p>
+
+            <div class="sunWrap">
+                <div id="sunBall" class="younger" aria-label="Sun (illustration)"></div>
+            </div>
+        </section>
+            <!--Form Section till head av valt-->
+        <section id="form" class="card">
+            <h2>Form</h2>
+            <form id="sunForm">
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" required />
+                </div>
+            <!--Val till solen-->
+                <div class="field">
+                    <label for="fav">Which do you like?</label>
+                    <select id="fav" name="fav" required>
+                        <option value="" selected disabled>Choose…</option>
+                        <option>Green Sun</option>
+                        <option>Yellow Sun</option>
+                        <option>Pink Sun</option>
+                        <option>Blue Sun</option>
+                    </select>
+                </div>
+            <!--Meddelande till form-->
+                <div class="field">
+                    <label for="msg">Message</label>
+                    <textarea id="msg" name="msg" rows="4" required></textarea>
+                </div>
+                <!--Submit button-->
+                <button class="btn primary" type="submit">Submit</button>
+                <p class="muted" id="status" style="display:none;"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">© <span id="year"></span> All rights reserved.</div>
+    </footer>
+</body>
+</html>

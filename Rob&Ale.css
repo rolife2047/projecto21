@@ -1,0 +1,14 @@
+:root {
+    --bg:black; --card: blue; --text:White; --muted:lightblue;
+    --line:gray; --pri:cyan; --danger:magenta;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: system-ui, Segoe UI, Arial;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+}
